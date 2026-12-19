@@ -1,3 +1,6 @@
+> [!WARNING]
+> **This project is deprecated and no longer works.** Amazon has removed the archive page this extension relied on, so the extension can no longer open archived orders. The repository is archived and will not receive further updates.
+
 <div style="display: flex; align-items: flex-start; gap: 20px;">
   <div style="flex: 1;">
     
